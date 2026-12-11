@@ -1,0 +1,6 @@
+{
+  "name": "Milliydaman Monitor",
+  "description": "24/7 jonli HLS efir oqimini kuzatish, promo-banner va kodlarni aniqlash hamda Telegram akkauntlar orqali @Milliydaman_bot ga avtomatik yuborish ilovasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

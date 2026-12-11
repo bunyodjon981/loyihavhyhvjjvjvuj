@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Milliydaman Monitor</string>
+    <string name="app_brand_full">MILLIYDAMAN AUTO MONITOR</string>
+    <string name="tab_control">Boshqaruv</string>
+    <string name="tab_accounts">Akkaunt</string>
+    <string name="tab_logs">Loglar</string>
+    <string name="screen_live">Live Efir</string>
+    <string name="btn_start_service">Ishga tushirish</string>
+    <string name="btn_stop_service">To\'xtatish</string>
+    <string name="btn_bot_live">Bot Live</string>
+    <string name="btn_open_live">Live Video</string>
+    <string name="btn_send_manual">Yuborish</string>
+    <string name="btn_request_code">Kod so\'rash</string>
+    <string name="btn_connect_account">Ulash</string>
+    <string name="btn_reconnect_account">Qayta ulash</string>
+    <string name="btn_disconnect_account">Sessiyani uzish</string>
+    <string name="btn_save_settings">Saqlash</string>
+    <string name="btn_battery_unrestricted">Batareya cheklovini o\'chirish</string>
+    <string name="btn_clear_logs">Loglarni tozalash</string>
+    <string name="notification_channel_name">24/7 Efir Kuzatuv Servisi</string>
+    <string name="notification_channel_desc">Jonli efir oqimini tekshirish va promo kodlarni yuborish bildirishnomasi</string>
+</resources>
